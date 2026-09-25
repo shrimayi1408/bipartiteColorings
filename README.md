@@ -1,16 +1,16 @@
 # Graph Coloring Structure Visualizer
 
-An interactive browser-based tool for exploring how the structure of a **coloring graph C_k(G)** changes when edges are removed from a base graph G. Built as a computational companion to research on graph coloring reconfiguration, specifically Sara Krehbiel's research.
+An interactive browser-based tool for exploring how the structure of a **coloring graph C_k(G)** changes when edges are removed from a base graph G. Built as an aid to research on graph coloring reconfiguration, specifically Sara Krehbiel's research.
 
 ---
 
 ## What This Project Studies
 
-Given a graph G and a number of colors k, the **coloring graph C_k(G)** is a graph where:
+Given a fixed graph G and a number of colors k=3, the **coloring graph C_k(G)** is a graph where:
 - Every **node** is a proper k-coloring of G
 - Every **edge** connects two colorings that differ by exactly one vertex recolor
 
-This tool lets you modify G by removing edges and immediately see how C_k(G) responds — specifically, where **bottlenecks** (high-degree nodes) appear or shift, and how the overall connectivity structure changes depending on *which* edges you remove.
+This tool lets you modify G by removing edges and immediately see how C_k(G) responds — specifically, where high-degree nodes appear or shift, and how the overall connectivity structure changes depending on *which* edges you remove.
 
 The core research question: **does it matter whether you remove edges from the busiest node or a less-connected node?** Removing from a high-degree vertex tends to create vertically stacked, hub-dominated coloring graphs; removing from lower-degree vertices spreads connectivity more evenly.
 
@@ -23,9 +23,6 @@ This project builds on two papers:
 **Ardila, Owen, Sullivant — "Geodesics in CAT(0) Cubical Complexes" (2011)**
 The coloring graph C_k(G) can be given the structure of a CAT(0) cube complex, where cubes correspond to sets of vertices that can be recolored simultaneously and independently (independent sets in G with free alternate colors). In a CAT(0) space there is always a unique shortest path (geodesic) between any two points — meaning there is always a unique "smoothest" recoloring path between any two colorings.
 
-**Krehbiel et al. — "Cut-Colorings in Coloring Graphs" (2019)**
-A **cut coloring** is a proper k-coloring whose removal disconnects C_k(G). Krehbiel et al. proved that no 3-mixing graph (one where any coloring is reachable from any other via single-vertex recolors) has a cut coloring with k=3 colors. This result shapes the project's direction: since the space stays connected under modifications with k=3, any structural changes we observe are about *shape* — bottleneck formation, degree distribution, cube dimension — not fragmentation.
-
 ---
 
 ## Features
@@ -37,29 +34,21 @@ A **cut coloring** is a proper k-coloring whose removal disconnects C_k(G). Kreh
 - **3D force-directed layout** — coloring graphs render in interactive 3D (drag to rotate) so cube structure is visible rather than a tangle of intersecting lines
 
 ---
-
-## File Structure
-
-```
+FILE STRUCTURE
 project/
-├── myProj.html          # Main application — open this in Chrome
-├── bipartite_study.py   # Python: systematic study of K_{m,n} graphs
-│                          Runs CAT(0) flag condition check + cut-coloring
-│                          detection across K_{2,3}, K_{2,4}, K_{3,3},
-│                          K_{3,4}, K_{4,4} with k=3
-├── cat0_coloring.py     # Python: CAT(0) flag condition checker
-│                          Enumerates colorings, finds cubes (by dimension),
-│                          deduplicates by corner-set, checks Gromov's flag
-│                          condition via Bron-Kerbosch clique enumeration
+├── index.html # Main application — open this in Chrome
+│     K3,4 graph with multi-panel comparison,
+│     3D coloring graph visualization, articulation
+│     point detection, and analysis overlay
+├── myProj.html # Earlier prototype — K3,3 with Cytoscape 2D
+│     coloring graph (kept for reference/comparison)
 └── README.md
-```
-
 ---
 
 ## How to Run
 
 ### Browser tool (`myProj.html`)
-No installation needed. Open `myProj.html` directly in Chrome.
+No installation needed. Open `myProj.html` directly in Chrome or click the link `https://shrimayi1408.github.io/bipartiteColorings/`
 
 - The first panel loads automatically with the default graph
 - Click any edge in the left (base graph) panel to remove it — the coloring graph on the right updates immediately
