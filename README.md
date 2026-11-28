@@ -159,7 +159,7 @@ All logic is in the `<script>` block of [index.html](index.html).
 
 | Function | What it does |
 |---|---|
-| `enumerateColorings(vertices, edges, k)` | Generates every k^|V| assignment recursively and keeps the proper ones |
+| `enumerateColorings(vertices, edges, k)` | Generates every k^|V| assignment and keeps the proper ones. |
 | `flippableVertices(coloring, vertices, adjacencyList, k)` | For each vertex, lists the alternative colors it could legally take |
 | `ckey(coloring)` | Turns a coloring into a canonical string key for set lookups |
 | `buildColoringGraphAdj(...)` | Builds C_k(G) as an adjacency map (`Map<key, key[]>`) |
