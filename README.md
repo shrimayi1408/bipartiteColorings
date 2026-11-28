@@ -67,7 +67,7 @@ The default is K₃,₃, built from two vertex sets:
 FILE STRUCTURE
 project/
 ├── index.html # Main application — open this in Chrome
-│     K3,4 graph with multi-panel comparison,
+│     K3,3 graph with multi-panel comparison,
 │     3D coloring graph visualization, articulation
 │     point detection, and analysis overlay
 ├── myProj.html # Earlier prototype — K3,3 with Cytoscape 2D
@@ -77,15 +77,15 @@ project/
 
 ## How to Run
 
-### Browser tool (`myProj.html`)
-No installation needed. Open `myProj.html` directly in Chrome or click the link `https://shrimayi1408.github.io/bipartiteColorings/`
+### Browser tool (`index.html`)
+No installation needed. Open `index.html` directly in Chrome or click the link `https://shrimayi1408.github.io/bipartiteColorings/`
 
 - The first panel loads automatically with the default graph
 - Click any edge in the left (base graph) panel to remove it — the coloring graph on the right updates immediately
 - Press `Add Panel` to add a new modification starting fresh from the original graph
 - Press `Show Analysis` to open the comparison overlay
 
-To change the graph, edit these lines near the top of the `<script>` block in `myProj.html`:
+To change the graph, edit these lines near the top of the `<script>` block in `index.html`:
 ```javascript
 const m = ['A', 'B', 'C'];          // left side
 const n = ['D', 'E', 'F'];          // right side
