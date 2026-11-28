@@ -64,6 +64,9 @@ The default is K₃,₃, built from two vertex sets:
 - **3D force-directed layout** — coloring graphs render in interactive 3D (drag to rotate) so cube structure is visible rather than a tangle of intersecting lines
 
 ---
+Image:
+<img width="1297" height="762" alt="Screenshot 2026-11-27 at 8 42 04 PM" src="https://github.com/user-attachments/assets/1ea7d3c2-8209-47f4-8423-f65f1a25e4c4" />
+
 FILE STRUCTURE
 project/
 ├── index.html # Main application — open this in Chrome
