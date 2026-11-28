@@ -1,18 +1,13 @@
 # Coloring Graph Visualizer
 
-<<<<<<< HEAD
 An interactive, in-browser tool for exploring **coloring graphs** C_k(G). Start from a base graph G (default: the complete bipartite graph K₃,₃ with k = 3 colors), click edges to delete them, and watch the 3D coloring graph recompute and re-render live. Multiple panels let you try different edge deletions side by side and compare them.
 
 Everything lives in a single file, [index.html](index.html). There is no build step and no install.
-=======
-An interactive browser-based tool for exploring how the structure of a **coloring graph C_k(G)** changes when edges are removed from a base graph G. Built as an aid to research on graph coloring reconfiguration, specifically Sara Krehbiel's research.
->>>>>>> 88eeafbfedefd752c26f7d2a0f4f3c5c7d8f9992
 
 ---
 
 ## Quick start
 
-<<<<<<< HEAD
 1. Open `index.html` in a modern browser (Chrome recommended).
 2. You need an internet connection the first time, because the two libraries load from CDNs (see [Dependencies](#dependencies)).
 3. Use the page:
@@ -25,13 +20,6 @@ An interactive browser-based tool for exploring how the structure of a **colorin
 | **Drag** in a coloring-graph pane | Rotates the 3D view. Scroll to zoom. |
 | **Hover** a node | Shows its coloring as `vertex:color` pairs, e.g. `A:0 B:0 C:0 D:1 E:2 F:1`. |
 | **Legend** (top-right) | Explains the node colors. |
-=======
-Given a fixed graph G and a number of colors k=3, the **coloring graph C_k(G)** is a graph where:
-- Every **node** is a proper k-coloring of G
-- Every **edge** connects two colorings that differ by exactly one vertex recolor
-
-This tool lets you modify G by removing edges and immediately see how C_k(G) responds — specifically, where high-degree nodes appear or shift, and how the overall connectivity structure changes depending on *which* edges you remove.
->>>>>>> 88eeafbfedefd752c26f7d2a0f4f3c5c7d8f9992
 
 To reset a panel, reload the page or add a fresh panel.
 
@@ -65,8 +53,6 @@ Edit the "Graph sample data" block in the `<script>` of `index.html`.
 
 The default is K₃,₃, built from two vertex sets:
 
-<<<<<<< HEAD
-=======
 ---
 
 ## Features
@@ -100,7 +86,6 @@ No installation needed. Open `myProj.html` directly in Chrome or click the link 
 - Press `Show Analysis` to open the comparison overlay
 
 To change the graph, edit these lines near the top of the `<script>` block in `myProj.html`:
->>>>>>> 88eeafbfedefd752c26f7d2a0f4f3c5c7d8f9992
 ```javascript
 const m = ['A', 'B', 'C'];          // left side
 const n = ['D', 'E', 'F'];          // right side
